@@ -24,7 +24,7 @@ public class PlayerJoinListener implements Listener {
         if (!plugin.getIslandManager().hasIsland(player.getUniqueId())) {
             plugin.getServer().getScheduler().runTaskLater(plugin, () -> {
                 player.sendMessage("§6§l欢迎来到空岛生存！");
-                player.sendMessage("§e输入 §f/island create §e创建你的专属空岛开始冒险！");
+                player.sendMessage("§e输入 §f/is §e创建你的专属空岛开始冒险！");
             }, 20L);
         }
     }
