@@ -1,0 +1,219 @@
+# =============================================
+# 空岛挑战配置
+# =============================================
+# type: SUBMIT_ITEM=提交物品  KILL_MOB=击杀（自动监听）  FISH=钓鱼（提交鱼类物品）
+# category: LOGGING / BUILDING / COMBAT / FISHING / FARMING
+# material: Bukkit Material 名称（大写）
+
+quests:
+
+  # ── 伐木类 ──────────────────────────────────────────────────────────────────
+  submit_oak_log:
+    name: "橡木收集"
+    description: "收集 32 块橡木原木。"
+    type: SUBMIT_ITEM
+    category: LOGGING
+    target: 32
+    material: OAK_LOG
+    reward:
+      exp: 30
+      items:
+        - material: OAK_SAPLING
+          amount: 8
+        - material: STICK
+          amount: 32
+
+  submit_birch_log:
+    name: "白桦木收集"
+    description: "收集 32 块白桦原木。"
+    type: SUBMIT_ITEM
+    category: LOGGING
+    target: 32
+    material: BIRCH_LOG
+    reward:
+      exp: 40
+      items:
+        - material: BIRCH_SAPLING
+          amount: 8
+        - material: BONE_MEAL
+          amount: 16
+
+  submit_planks:
+    name: "木板加工"
+    description: "提交 64 块任意木板。"
+    type: SUBMIT_ITEM
+    category: LOGGING
+    target: 64
+    material: OAK_PLANKS
+    reward:
+      exp: 50
+      items:
+        - material: CRAFTING_TABLE
+          amount: 2
+        - material: CHEST
+          amount: 2
+
+  # ── 建筑类 ──────────────────────────────────────────────────────────────────
+  submit_cobblestone:
+    name: "圆石收集"
+    description: "提交 64 块圆石。"
+    type: SUBMIT_ITEM
+    category: BUILDING
+    target: 64
+    material: COBBLESTONE
+    reward:
+      exp: 40
+      items:
+        - material: STONE_PICKAXE
+          amount: 1
+        - material: FURNACE
+          amount: 1
+
+  submit_dirt:
+    name: "泥土收集"
+    description: "提交 64 块泥土。"
+    type: SUBMIT_ITEM
+    category: BUILDING
+    target: 64
+    material: DIRT
+    reward:
+      exp: 30
+      items:
+        - material: GRASS_BLOCK
+          amount: 16
+        - material: BONE_MEAL
+          amount: 8
+
+  submit_glass:
+    name: "玻璃制造"
+    description: "提交 32 块玻璃。"
+    type: SUBMIT_ITEM
+    category: BUILDING
+    target: 32
+    material: GLASS
+    reward:
+      exp: 60
+      items:
+        - material: GLASS_PANE
+          amount: 32
+
+  # ── 战斗类 ──────────────────────────────────────────────────────────────────
+  submit_rotten_flesh:
+    name: "僵尸猎人"
+    description: "提交 16 块腐肉（击杀僵尸获得）。"
+    type: SUBMIT_ITEM
+    category: COMBAT
+    target: 16
+    material: ROTTEN_FLESH
+    reward:
+      exp: 60
+      items:
+        - material: IRON_SWORD
+          amount: 1
+        - material: COOKED_BEEF
+          amount: 8
+
+  submit_spider_eye:
+    name: "蜘蛛猎手"
+    description: "提交 8 个蜘蛛眼（击杀蜘蛛获得）。"
+    type: SUBMIT_ITEM
+    category: COMBAT
+    target: 8
+    material: SPIDER_EYE
+    reward:
+      exp: 70
+      items:
+        - material: FERMENTED_SPIDER_EYE
+          amount: 4
+        - material: IRON_HELMET
+          amount: 1
+
+  submit_bone:
+    name: "骨头收集"
+    description: "提交 16 块骨头（击杀骷髅获得）。"
+    type: SUBMIT_ITEM
+    category: COMBAT
+    target: 16
+    material: BONE
+    reward:
+      exp: 50
+      items:
+        - material: BONE_MEAL
+          amount: 32
+        - material: BOW
+          amount: 1
+
+  # ── 钓鱼类 ──────────────────────────────────────────────────────────────────
+  submit_cod:
+    name: "鳕鱼收集"
+    description: "提交 8 条鳕鱼（钓鱼获得）。"
+    type: SUBMIT_ITEM
+    category: FISHING
+    target: 8
+    material: COD
+    reward:
+      exp: 50
+      items:
+        - material: COOKED_COD
+          amount: 8
+
+  submit_salmon:
+    name: "鲑鱼收集"
+    description: "提交 8 条鲑鱼（钓鱼获得）。"
+    type: SUBMIT_ITEM
+    category: FISHING
+    target: 8
+    material: SALMON
+    reward:
+      exp: 60
+      items:
+        - material: COOKED_SALMON
+          amount: 8
+        - material: FISHING_ROD
+          amount: 1
+
+  # ── 农业类 ──────────────────────────────────────────────────────────────────
+  submit_wheat:
+    name: "小麦收割"
+    description: "提交 32 束小麦。"
+    type: SUBMIT_ITEM
+    category: FARMING
+    target: 32
+    material: WHEAT
+    reward:
+      exp: 50
+      items:
+        - material: BREAD
+          amount: 16
+        - material: HAY_BLOCK
+          amount: 4
+
+  submit_carrot:
+    name: "胡萝卜农场"
+    description: "提交 32 根胡萝卜。"
+    type: SUBMIT_ITEM
+    category: FARMING
+    target: 32
+    material: CARROT
+    reward:
+      exp: 50
+      items:
+        - material: GOLDEN_CARROT
+          amount: 4
+        - material: CARROT
+          amount: 16
+
+  submit_potato:
+    name: "马铃薯丰收"
+    description: "提交 32 个马铃薯。"
+    type: SUBMIT_ITEM
+    category: FARMING
+    target: 32
+    material: POTATO
+    reward:
+      exp: 50
+      items:
+        - material: BAKED_POTATO
+          amount: 16
+        - material: POTATO
+          amount: 16

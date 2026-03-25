@@ -1,0 +1,21 @@
+# =============================================
+# SkyblockPlugin 配置文件
+# =============================================
+
+world:
+  # 空岛世界名称（修改后需删除旧世界文件夹）
+  name: skyblock
+
+island:
+  # 岛屿中心之间的距离（格）
+  # 建议不低于 schematic 尺寸的 2 倍，防止岛屿重叠
+  spacing: 500
+
+  # 每行放多少座岛（超出后换行）
+  row-size: 100
+
+  # 岛屿粘贴的基准高度（Y 轴）
+  height: 64
+
+  # 默认使用的 schematic 文件名（放在 schematics/ 目录下）
+  default-schematic: default.schem
